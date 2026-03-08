@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Data Files (تجاهل البيانات المولدة والمنظفة لأنها تأخذ مساحة ولا داعي لرفعها)
+data/incoming/*.json
+data/cleaned/*.csv
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Configuration (إذا كنت ستضع كلمات مرور في ملفات معينة مستقبلاً)
+config/config.json
